@@ -5340,3 +5340,348 @@ header nav a.activePage {
   outline-offset: 5px;
   border-radius: 999px;
 }
+
+@media (max-width: 700px) {
+
+  /* Prevent horizontal overflow */
+  html,
+  body,
+  #root {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  /* All case-study page containers */
+  .culturalCase,
+  .marketCase,
+  .chatCase,
+  .hciCase {
+    width: 100%;
+    max-width: 100%;
+    padding: 5.5rem 18px 0 !important;
+    overflow: hidden;
+  }
+
+  /* Back link */
+  .caseBack {
+    margin-bottom: 2.5rem;
+    font-size: 9px;
+    line-height: 1.4;
+  }
+
+  /* Make every main case-study section fit the phone */
+  .culturalCase section,
+  .marketCase section,
+  .chatCase section,
+  .hciCase section {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  /* Hero sections */
+  .culturalHero,
+  .marketHero,
+  .chatCaseHero,
+  .hciHero {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 2rem !important;
+    padding-bottom: 4rem !important;
+  }
+
+  /* Keep text before image on mobile */
+  .culturalHero>img,
+  .marketHero>img,
+  .chatCaseHero>img,
+  .hciHero>img {
+    order: initial !important;
+  }
+
+  /* Mobile hero headings */
+  .culturalHero h1,
+  .marketHero h1,
+  .chatCaseHero h1,
+  .hciHero h1 {
+    max-width: 100%;
+    margin: 0.15em 0 0.25em;
+    font-size: clamp(3.2rem, 17vw, 4.7rem) !important;
+    line-height: 0.9 !important;
+    overflow-wrap: anywhere;
+  }
+
+  .culturalHero h2,
+  .marketHero h2,
+  .chatCaseHero h2,
+  .hciHero h2 {
+    max-width: 100%;
+    font-size: clamp(1.45rem, 7vw, 2rem) !important;
+    line-height: 1.2;
+  }
+
+  .culturalHero p,
+  .marketHero p,
+  .chatCaseHero p,
+  .hciHero p {
+    max-width: 100% !important;
+    font-size: 0.95rem !important;
+    line-height: 1.7 !important;
+  }
+
+  /* Hero and case-study images */
+  .culturalHero img,
+  .marketHero img,
+  .chatCaseHero img,
+  .hciHero img,
+  .culturalCase img,
+  .marketCase img,
+  .chatCase img,
+  .hciCase img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  /* Project metadata */
+  .caseMeta {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+    margin-top: 2rem;
+  }
+
+  .caseMeta span {
+    min-width: 0;
+  }
+
+  /* General case-study section spacing */
+  .caseSummary,
+  .caseResearch,
+  .journeySection,
+  .iterationSection,
+  .testingSection,
+  .reflectionSection,
+  .marketProblem,
+  .marketAudience,
+  .marketJourney,
+  .marketScreens,
+  .marketTech,
+  .marketReflection,
+  .chatChallenge,
+  .chatAnatomy,
+  .chatModes,
+  .chatFlow,
+  .directSection,
+  .chatSystem,
+  .chatComponents,
+  .chatReflection,
+  .culturalResearch,
+  .culturalExploration,
+  .culturalAuth,
+  .culturalHome,
+  .culturalDiscovery,
+  .culturalContributor,
+  .culturalTesting,
+  .culturalReflection {
+    padding-top: 4.5rem !important;
+    padding-bottom: 4.5rem !important;
+  }
+
+  /* Convert desktop grids into one column */
+  .caseSummary,
+  .caseSectionTitle,
+  .researchCopy,
+  .personaSection,
+  .reflectionSection,
+  .marketProblem,
+  .marketReflection,
+  .chatChallenge,
+  .chatReflection,
+  .iterationIntro,
+  .directLayout,
+  .flowCopy,
+  .contributorLayout {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 1.5rem !important;
+  }
+
+  /* Section titles */
+  .caseSectionTitle {
+    margin-bottom: 2.5rem !important;
+  }
+
+  .caseSectionTitle h2,
+  .caseSummary h2,
+  .marketProblem h2,
+  .marketReflection h2,
+  .chatChallenge h2,
+  .chatReflection h2,
+  .reflectionSection h2,
+  .personaSection h2 {
+    max-width: 100%;
+    font-size: clamp(2.25rem, 11vw, 3.4rem) !important;
+    line-height: 1.05 !important;
+    overflow-wrap: anywhere;
+  }
+
+  /* Multi-card grids */
+  .researchMethods,
+  .taskGrid,
+  .findingGrid,
+  .iterationGrid,
+  .boardPair,
+  .valueGrid,
+  .featureList,
+  .techGrid,
+  .anatomyGrid,
+  .systemNotes,
+  .componentGrid,
+  .chatIterationGrid,
+  .culturalAnnotations,
+  .culturalImagePair,
+  .explorationScreens,
+  .marketScreenGrid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .researchMethods {
+    margin-left: 0 !important;
+  }
+
+  /* Journey arrows */
+  .journeyFlow {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 1rem !important;
+  }
+
+  .journeyFlow i {
+    transform: rotate(90deg);
+    text-align: center;
+  }
+
+  /* Cards */
+  .valueGrid>div,
+  .techGrid>div,
+  .iterationGrid>div,
+  .componentGrid>div,
+  .needsCard {
+    min-height: 0 !important;
+    padding: 1.5rem !important;
+  }
+
+  /* Persona section */
+  .personaSection {
+    padding: 2rem 18px !important;
+    margin-bottom: 4.5rem !important;
+  }
+
+  .personaSection blockquote {
+    margin-top: 1.8rem;
+    padding-left: 1rem;
+    font-size: clamp(1.5rem, 7vw, 2.1rem);
+  }
+
+  /* Figures and captions */
+  figure {
+    max-width: 100%;
+    min-width: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  figcaption,
+  .modeCompare figcaption,
+  .chatIterationGrid figcaption {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+  }
+
+  /* Image groups */
+  .modeCompare,
+  .boardPair,
+  .culturalImagePair,
+  .explorationScreens,
+  .chatIterationGrid {
+    gap: 2.5rem !important;
+  }
+
+  /* Prevent large screenshots from forcing overflow */
+  .chatWideImage,
+  .chatFlowImage,
+  .boardImage,
+  .culturalFullImage,
+  .marketScreens>img,
+  .directLayout img,
+  .chatSystem>img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    border-radius: 4px !important;
+  }
+
+  /* Horizontal content that is genuinely too wide */
+  .wideTable,
+  .tableWrapper,
+  .flowDiagram,
+  .prototypeBoard {
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Lists */
+  .culturalCase ul,
+  .marketCase ul,
+  .chatCase ul,
+  .hciCase ul {
+    padding-left: 1.2rem;
+  }
+
+  .culturalCase li,
+  .marketCase li,
+  .chatCase li,
+  .hciCase li {
+    margin-bottom: 0.8rem;
+    line-height: 1.6;
+  }
+
+  /* Paragraph readability */
+  .culturalCase p,
+  .marketCase p,
+  .chatCase p,
+  .hciCase p {
+    overflow-wrap: break-word;
+  }
+
+  /* Bottom reflection buttons */
+  .marketReflection a,
+  .chatReflection a,
+  .caseNext a,
+  .reflectionSection a {
+    max-width: 100%;
+    padding: 13px 18px;
+    line-height: 1.45;
+    text-align: center;
+  }
+
+  /* Video phone frame */
+  .hciFlowVideo {
+    grid-template-columns: minmax(0, 1fr) !important;
+    max-width: 320px;
+    gap: 1.5rem;
+  }
+
+  .phoneVideoFrame {
+    width: min(100%, 270px) !important;
+  }
+}
