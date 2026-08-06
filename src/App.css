@@ -77,13 +77,13 @@ nav a,
 .menu,
 .themeToggle {
   font: 400 11px DM Mono, monospace;
-  letter-spacing: .08em;
+  letter-spacing: 0.08em;
   padding: 8px 0;
   border-bottom: 1px solid transparent;
 }
 
-nav a:first-child,
-nav a:hover {
+nav a:hover,
+nav a.activePage {
   border-color: currentColor;
 }
 
@@ -3468,96 +3468,6 @@ nav a.activePage {
   margin-bottom: 0
 }
 
-.culturalDemo {
-  padding: clamp(6rem, 10vw, 10rem) 0;
-  border-top: 1px solid #aaa8a3
-}
-
-.culturalDemoLayout {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr);
-  gap: clamp(3rem, 7vw, 7rem);
-  align-items: center
-}
-
-.culturalDemoVisual {
-  background: var(--culture-deep);
-  color: #f8f6ef;
-  border-radius: 9px;
-  padding: clamp(2.5rem, 5vw, 5.5rem);
-  min-height: 460px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  box-shadow: 0 22px 58px rgba(38, 91, 81, .15)
-}
-
-.culturalDemoVisual .demoEyebrow {
-  font: 10px DM Mono, monospace;
-  letter-spacing: .13em
-}
-
-.culturalDemoVisual h3 {
-  font: 400 clamp(2.5rem, 4.7vw, 5rem)/1.04 'Libre Caslon Display', serif;
-  margin: .35em 0
-}
-
-.culturalDemoVisual>p:not(.demoEyebrow) {
-  font-size: .96rem;
-  line-height: 1.7;
-  max-width: 580px
-}
-
-.demoTags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .6rem;
-  margin-top: 1.5rem
-}
-
-.demoTags span {
-  border: 1px solid rgba(255, 255, 255, .55);
-  border-radius: 999px;
-  padding: 9px 13px;
-  font: 9px DM Mono, monospace
-}
-
-.demoIntro {
-  font-size: 1.02rem;
-  line-height: 1.75;
-  margin: 0 0 2.5rem
-}
-
-.culturalDemoSteps ol {
-  list-style: none;
-  padding: 0;
-  margin: 0
-}
-
-.culturalDemoSteps li {
-  display: grid;
-  grid-template-columns: 42px 1fr;
-  gap: 1.25rem;
-  padding: 1.35rem 0;
-  border-top: 1px solid #8daba5
-}
-
-.culturalDemoSteps li>span {
-  font: 10px DM Mono, monospace;
-  padding-top: .45rem
-}
-
-.culturalDemoSteps h3 {
-  font: 400 clamp(1.4rem, 2vw, 2rem)/1.2 'Libre Caslon Display', serif;
-  margin: 0 0 .35rem
-}
-
-.culturalDemoSteps li p {
-  font-size: .9rem;
-  line-height: 1.65;
-  margin: 0
-}
-
 .culturalAccessibility {
   display: grid;
   grid-template-columns: .65fr 1.35fr;
@@ -4993,6 +4903,7 @@ nav a.activePage {
   color: #eee1ec
 }
 
+
 @media(max-width:1000px) {
   .developmentJourney {
     grid-template-columns: 1fr 1fr
@@ -5683,5 +5594,453 @@ header nav a.activePage {
 
   .phoneVideoFrame {
     width: min(100%, 270px) !important;
+  }
+}
+
+/* =========================================================
+   CULTURAL DEMO — COMPLETE RESPONSIVE FIX
+   Keep this at the very bottom of App.css
+   ========================================================= */
+
+.culturalDemo {
+  display: block;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: clamp(5rem, 9vw, 9rem) 0;
+}
+
+.culturalDemoLayout {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+
+  width: 100%;
+  min-width: 0;
+}
+
+.culturalDemoVisual {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+
+  padding: clamp(2rem, 4vw, 3.5rem);
+  border-radius: 18px;
+
+  background: #397d73;
+  color: #ffffff;
+}
+
+.culturalDemoVisual .demoEyebrow {
+  display: block;
+  width: 100%;
+
+  margin: 0 0 1.4rem;
+
+  font: 400 10px/1.5 "DM Mono", monospace;
+  letter-spacing: 0.1em;
+
+  white-space: normal;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+.culturalDemoVisual h3 {
+  width: 100%;
+  margin: 0 0 1.2rem;
+
+  font-family: "Libre Caslon Display", Georgia, serif;
+  font-size: clamp(2rem, 3.5vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.08;
+
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+.culturalDemoVisual>p:not(.demoEyebrow) {
+  width: 100%;
+  max-width: 40rem;
+  margin: 0;
+
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.demoTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.demoTags span {
+  display: inline-flex;
+  width: auto;
+
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+
+  font: 400 9px/1.4 "DM Mono", monospace;
+  letter-spacing: 0.06em;
+
+  white-space: nowrap;
+}
+
+.culturalDemoSteps {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+.culturalDemoSteps .demoIntro {
+  width: 100%;
+  max-width: 45rem;
+  margin: 0 0 2rem;
+
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.culturalDemoSteps ol {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.culturalDemoSteps li {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 1.25rem;
+
+  width: 100%;
+  padding: 1.5rem 0;
+  border-top: 1px solid rgba(128, 128, 128, 0.35);
+}
+
+.culturalDemoSteps li:last-child {
+  border-bottom: 1px solid rgba(128, 128, 128, 0.35);
+}
+
+.culturalDemoSteps li>span {
+  width: auto;
+  font: 400 10px/1.5 "DM Mono", monospace;
+  letter-spacing: 0.08em;
+}
+
+.culturalDemoSteps li>div {
+  width: 100%;
+  min-width: 0;
+}
+
+.culturalDemoSteps li h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+  line-height: 1.3;
+}
+
+.culturalDemoSteps li p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+/* Stack the card and steps on tablets and phones */
+@media screen and (max-width: 900px) {
+  .culturalCase .culturalDemo {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    padding: 4.5rem 0 !important;
+  }
+
+  .culturalCase .culturalDemoLayout {
+    display: flex !important;
+    flex-direction: column !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    gap: 2.5rem !important;
+  }
+
+  .culturalCase .culturalDemoVisual,
+  .culturalCase .culturalDemoSteps {
+    display: block !important;
+    flex: none !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+  }
+}
+
+/* Phone-specific sizing */
+@media screen and (max-width: 700px) {
+  .culturalCase .culturalDemo {
+    padding: 4rem 0 !important;
+    overflow: visible !important;
+  }
+
+  .culturalDemo .caseSectionTitle {
+    display: block !important;
+    width: 100% !important;
+    margin-bottom: 2rem !important;
+  }
+
+  .culturalDemo .caseSectionTitle h2 {
+    width: 100% !important;
+    max-width: 100% !important;
+
+    font-size: clamp(2.4rem, 11vw, 3.5rem) !important;
+    line-height: 1.04 !important;
+
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+  }
+
+  .culturalCase .culturalDemoVisual {
+    width: 100% !important;
+    min-width: 100% !important;
+
+    padding: 1.75rem 1.35rem !important;
+    border-radius: 14px !important;
+  }
+
+  .culturalDemoVisual .demoEyebrow {
+    width: 100% !important;
+
+    margin-bottom: 1rem !important;
+    font-size: 9px !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0.06em !important;
+
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+  }
+
+  .culturalDemoVisual h3 {
+    width: 100% !important;
+
+    font-size: clamp(1.8rem, 8vw, 2.5rem) !important;
+    line-height: 1.08 !important;
+  }
+
+  .culturalDemoVisual>p:not(.demoEyebrow) {
+    width: 100% !important;
+    font-size: 0.9rem;
+  }
+
+  .demoTags span {
+    white-space: normal;
+  }
+
+  .culturalDemoSteps li {
+    grid-template-columns: 32px minmax(0, 1fr) !important;
+    gap: 0.85rem !important;
+  }
+}
+
+/* Dark mode */
+[data-theme="dark"] .liveProjectCta {
+  border-color: rgba(113, 191, 176, 0.42);
+
+  background:
+    linear-gradient(135deg,
+      rgba(58, 159, 141, 0.16),
+      rgba(53, 112, 102, 0.08));
+}
+
+[data-theme="dark"] .liveProjectLabel {
+  color: #8acabc;
+}
+
+[data-theme="dark"] .liveProjectText small {
+  color: #bdb2ac;
+}
+
+[data-theme="dark"] .liveProjectArrow {
+  background: #75b9ab;
+  color: #1f2624;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .liveProjectCta {
+    width: 100%;
+    gap: 1rem;
+
+    margin-top: 2rem;
+    padding: 1.2rem;
+
+    border-radius: 14px;
+  }
+
+  .liveProjectText strong {
+    font-size: 1.4rem;
+  }
+
+  .liveProjectText small {
+    font-size: 0.72rem;
+  }
+
+  .liveProjectArrow {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+}
+
+.liveProjectCta {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 42px;
+  align-items: center;
+  gap: 1rem;
+
+  width: min(100%, 540px);
+  margin-top: 2.5rem;
+  padding: 1rem;
+
+  border: 1px solid rgba(53, 112, 102, 0.35);
+  border-radius: 16px;
+  background: rgba(53, 112, 102, 0.07);
+
+  color: inherit;
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.liveProjectIcon {
+  display: grid;
+  place-items: center;
+
+  width: 44px;
+  height: 44px;
+
+  border-radius: 12px;
+  background: #357066;
+  color: #ffffff;
+
+  font-size: 0.75rem;
+  line-height: 1;
+}
+
+.liveProjectContent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  width: 100%;
+  min-width: 0;
+}
+
+.liveProjectContent small {
+  display: block;
+  margin: 0 0 0.35rem;
+
+  font: 400 9px/1.4 "DM Mono", monospace;
+  letter-spacing: 0.14em;
+  color: #357066;
+}
+
+.liveProjectContent strong {
+  display: block;
+  margin: 0 0 0.25rem;
+
+  font-family: "Libre Caslon Display", Georgia, serif;
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.liveProjectContent>span {
+  display: block;
+
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: #77736f;
+}
+
+.liveProjectArrow {
+  display: grid;
+  place-items: center;
+
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid rgba(53, 112, 102, 0.4);
+  border-radius: 50%;
+
+  color: #357066;
+  font-size: 1rem;
+  line-height: 1;
+
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.liveProjectCta:hover {
+  transform: translateY(-3px);
+  border-color: #357066;
+  background: rgba(53, 112, 102, 0.12);
+  box-shadow: 0 15px 32px rgba(53, 112, 102, 0.14);
+}
+
+.liveProjectCta:hover .liveProjectArrow {
+  transform: translate(2px, -2px);
+  background: #357066;
+  color: #ffffff;
+}
+
+.liveProjectCta:focus-visible {
+  outline: 2px solid #357066;
+  outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+  .liveProjectCta {
+    grid-template-columns: 38px minmax(0, 1fr) 36px;
+    gap: 0.75rem;
+
+    width: 100%;
+    padding: 0.9rem;
+    border-radius: 14px;
+  }
+
+  .liveProjectIcon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .liveProjectContent strong {
+    font-size: 1.2rem;
+  }
+
+  .liveProjectContent>span {
+    font-size: 0.68rem;
+  }
+
+  .liveProjectArrow {
+    width: 36px;
+    height: 36px;
   }
 }

@@ -284,8 +284,77 @@ function App() {
         </section>}
         {pathname === "/projects/cultural" && <article className="culturalCase">
           <a className="caseBack" href="/work" onClick={(event) => navigate(event, "/work")}>&larr; ALL UX PROJECTS</a>
-          <section id="case-overview" className="culturalHero" data-reveal><div><p className="caseKicker">FINAL-YEAR PROJECT  /  UX/UI + FULL-STACK DEVELOPMENT</p><h1>Virtual International Student Day</h1><h2>A participatory cultural exchange that helps international students share stories, discover one another and feel represented.</h2><p>I independently designed and developed a responsive web platform where students explore country stalls, publish multimedia cultural content and connect through reactions, comments, ratings and translation.</p><div className="caseMeta"><span><b>ROLE</b>Research, UX/UI & Development</span><span><b>STACK</b>Next.js, Supabase, APIs</span><span><b>CONTEXT</b>Final-year dissertation project</span></div><a className="liveProjectCta" href="https://virtual-international-student-day.vercel.app/" target="_blank" rel="noreferrer"><span><b>VIEW THE LIVE PROJECT</b><small>Explore the working Virtual International Student Day platform</small></span><i aria-hidden="true">&#8599;</i></a></div><img src="/portfolio/final-year-mockup.png" alt="Virtual International Student Day login and cultural stall discovery screens" /></section>
+          <section
+            id="case-overview"
+            className="culturalHero"
+            data-reveal
+          >
+            <div>
+              <p className="caseKicker">
+                FINAL-YEAR PROJECT / UX/UI + FULL-STACK DEVELOPMENT
+              </p>
 
+              <h1>Virtual International Student Day</h1>
+
+              <h2>
+                A participatory cultural exchange that helps international students
+                share stories, discover one another and feel represented.
+              </h2>
+
+              <p>
+                I independently designed and developed a responsive web platform where
+                students explore country stalls, publish multimedia cultural content and
+                connect through reactions, comments, ratings and translation.
+              </p>
+
+              <div className="caseMeta">
+                <span>
+                  <b>ROLE</b>
+                  Research, UX/UI &amp; Development
+                </span>
+
+                <span>
+                  <b>STACK</b>
+                  Next.js, Supabase, APIs
+                </span>
+
+                <span>
+                  <b>CONTEXT</b>
+                  Final-year dissertation project
+                </span>
+              </div>
+
+              <a
+                className="liveProjectCta"
+                href="https://virtual-international-student-day.vercel.app/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span className="liveProjectIcon" aria-hidden="true">
+                  ◉
+                </span>
+
+                <span className="liveProjectContent">
+                  <small>LIVE PROJECT</small>
+
+                  <strong>Explore the working platform</strong>
+
+                  <span>
+                    Open the complete Virtual International Student Day experience
+                  </span>
+                </span>
+
+                <span className="liveProjectArrow" aria-hidden="true">
+                  ↗
+                </span>
+              </a>
+            </div>
+
+            <img
+              src="/portfolio/final-year-mockup.png"
+              alt="Virtual International Student Day login and cultural stall discovery screens"
+            />
+          </section>
           <section className="caseSnapshot" aria-label="Project snapshot" data-reveal><div><span>THE PROBLEM</span><p>Cultural information can feel fragmented and passive for international students.</p></div><div><span>MY ROLE</span><p>Independent research, UX/UI design and full-stack development.</p></div><div><span>DELIVERABLE</span><p>A responsive, working cultural-exchange platform and dissertation.</p></div><div className="snapshotOutcome"><span>KEY OUTCOME</span><p>Students can create, discover and engage with multimedia cultural stalls.</p></div></section>
           <nav className="caseJumpNav" aria-label="Final-year project sections"><span>CASE STUDY</span><div><a href="#case-overview">Overview</a><a href="#case-research">Research</a><a href="#case-process">Process</a><a href="#case-product">Final product</a><a href="#case-build">Build</a><a href="#case-testing">Testing</a><a href="#case-outcome">Outcome</a></div></nav>
           <section className="culturalProblem" data-reveal><p>THE OPPORTUNITY</p><h2>Turn cultural discovery from passive browsing into meaningful participation.</h2><div><p>International students often need to navigate a new academic environment while also trying to build belonging. Existing cultural platforms can fragment information, prioritise popular content and leave language barriers unresolved.</p><p>The project reframed International Student Day as an always-accessible digital experience: one where students are not only viewers, but contributors who can represent their own cultures.</p></div></section>
@@ -384,9 +453,143 @@ function App() {
             <img src="/portfolio/feedback-extension-mockup.png" alt="Three ArtEase mobile screens showing the dashboard, extension request and critique hub" />
           </section>
 
-          <section className="caseSnapshot" aria-label="ArtEase project snapshot" data-reveal><div><span>THE CHALLENGE</span><p>Reduce uncertainty around stressful academic support tasks.</p></div><div><span>MY ROLE</span><p>UX research, interaction design, prototyping and usability evaluation.</p></div><div><span>DELIVERABLE</span><p>A tested mobile prototype for extensions, critique and tutor feedback.</p></div><div className="snapshotOutcome"><span>KEY OUTCOME</span><p>Clearer journeys that support confidence as well as task completion.</p></div></section><nav className="caseJumpNav" aria-label="ArtEase case study sections"><span>CASE STUDY</span><div><a href="#hci-overview">Overview</a><a href="#hci-research">Research</a><a href="#hci-definition">Definition</a><a href="#hci-flows">Flows</a><a href="#hci-iteration">Iteration</a><a href="#hci-testing">Testing</a><a href="#hci-outcome">Outcome</a></div></nav><section className="caseSummary" data-reveal><p>THE CHALLENGE</p><h2>Academic support systems work functionally-but often ignore how students feel when they need them most.</h2><div><p>Art & Design students balance studio work, dissertations, critiques and deadlines. Research showed that extension processes felt formal and confusing, critique sessions created anxiety, and rotating tutors produced feedback that was difficult to organise or compare.</p><p>The design question became: <em>How might a mobile support tool help students handle difficult academic tasks with more clarity, confidence and control?</em></p></div></section>
+          <section
+            className="caseSnapshot"
+            aria-label="ArtEase project snapshot"
+            data-reveal
+          >
+            <div>
+              <span>THE CHALLENGE</span>
+              <p>Reduce uncertainty around stressful academic support tasks.</p>
+            </div>
 
-          <section id="hci-research" className="caseResearch" data-reveal><div className="caseSectionTitle"><p>01  /  DISCOVERY</p><h2>Researching the whole student experience</h2></div><div className="researchMethods"><div><strong>4</strong><span>student interviews</span></div><div><strong>3</strong><span>core usability tasks</span></div><div><strong>2</strong><span>paper prototype rounds</span></div><div><strong>4</strong><span>final test participants</span></div></div><div className="researchCopy"><p>I combined interviews with Art & Design students, informal conversations with studio peers, observations during studio sessions and desk research into existing university platforms.</p><ul><li>Extension requests felt unclear and especially stressful when students were already overwhelmed.</li><li>Critique anxiety reduced participation, particularly for shy students.</li><li>Different tutors often gave conflicting advice with no easy way to compare it.</li><li>Deadlines were spread across notebooks, email and institutional platforms.</li></ul></div><img className="boardImage" loading="lazy" src="/portfolio/hci/board-1.jpg" alt="Research board showing the ArtEase problem, methods, findings and Maya persona" /></section>
+            <div>
+              <span>MY ROLE</span>
+              <p>UX research, interaction design, prototyping and usability evaluation.</p>
+            </div>
+
+            <div>
+              <span>DELIVERABLE</span>
+              <p>A tested mobile prototype for extensions, critique and tutor feedback.</p>
+            </div>
+
+            <div className="snapshotOutcome">
+              <span>KEY OUTCOME</span>
+              <p>Clearer journeys that support confidence as well as task completion.</p>
+            </div>
+          </section>
+
+          <nav
+            className="caseJumpNav"
+            aria-label="ArtEase case study sections"
+          >
+            <span>CASE STUDY</span>
+
+            <div>
+              <a href="#hci-overview">Overview</a>
+              <a href="#hci-research">Research</a>
+              <a href="#hci-definition">Definition</a>
+              <a href="#hci-flows">Flows</a>
+              <a href="#hci-iteration">Iteration</a>
+              <a href="#hci-testing">Testing</a>
+              <a href="#hci-outcome">Outcome</a>
+            </div>
+          </nav>
+
+          <section className="caseSummary" data-reveal>
+            <p>THE CHALLENGE</p>
+
+            <h2>
+              Academic support systems work functionally—but often ignore how students
+              feel when they need them most.
+            </h2>
+
+            <div>
+              <p>
+                Art &amp; Design students balance studio work, dissertations, critiques
+                and deadlines. Research showed that extension processes felt formal and
+                confusing, critique sessions created anxiety, and rotating tutors
+                produced feedback that was difficult to organise or compare.
+              </p>
+
+              <p>
+                The design question became:{" "}
+                <em>
+                  How might a mobile support tool help students handle difficult
+                  academic tasks with more clarity, confidence and control?
+                </em>
+              </p>
+            </div>
+          </section>
+
+          <section
+            id="hci-research"
+            className="caseResearch"
+            data-reveal
+          >
+            <div className="caseSectionTitle">
+              <p>01 / DISCOVERY</p>
+              <h2>Researching the whole student experience</h2>
+            </div>
+
+            <div className="researchMethods">
+              <div>
+                <strong>4</strong>
+                <span>student interviews</span>
+              </div>
+
+              <div>
+                <strong>3</strong>
+                <span>core usability tasks</span>
+              </div>
+
+              <div>
+                <strong>2</strong>
+                <span>paper prototype rounds</span>
+              </div>
+
+              <div>
+                <strong>4</strong>
+                <span>final test participants</span>
+              </div>
+            </div>
+
+            <div className="researchCopy">
+              <p>
+                I combined interviews with Art &amp; Design students, informal
+                conversations with studio peers, observations during studio sessions and
+                desk research into existing university platforms.
+              </p>
+
+              <ul>
+                <li>
+                  Extension requests felt unclear and especially stressful when students
+                  were already overwhelmed.
+                </li>
+
+                <li>
+                  Critique anxiety reduced participation, particularly for shy students.
+                </li>
+
+                <li>
+                  Different tutors often gave conflicting advice with no easy way to
+                  compare it.
+                </li>
+
+                <li>
+                  Deadlines were spread across notebooks, email and institutional
+                  platforms.
+                </li>
+              </ul>
+            </div>
+
+            <img
+              className="boardImage"
+              loading="lazy"
+              src="/portfolio/hci/board-1.jpg"
+              alt="Research board showing the ArtEase problem, methods, findings and Maya persona"
+            />
+          </section>
 
           <section className="personaSection" data-reveal><div><p>PRIMARY PERSONA</p><h2>Meet Maya</h2><p>Maya is a 21-year-old third-year Fine Art student balancing long studio days with dissertation work. Depression affects her motivation and organisation, while inconsistent tutor feedback makes it difficult to decide what to prioritise.</p><blockquote>"Every tutor says something different-I never know which advice to follow."</blockquote></div><div className="needsCard"><span>NEEDS</span><ul><li>A low-stress extension process</li><li>One place to organise tutor feedback</li><li>Reassurance before sharing artwork</li><li>Clear deadlines and progress</li></ul></div></section>
 
