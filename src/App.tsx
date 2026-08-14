@@ -372,7 +372,7 @@ function App() {
 
           <section className="culturalContributor" data-reveal><div className="caseSectionTitle"><p>07 / CONTRIBUTOR JOURNEY</p><h2>A structured editor helps students create rich content without needing technical knowledge.</h2></div><div className="contributorLayout"><img src="/portfolio/cultural/create-stall.png" alt="Create a cultural stall screen with country details and optional content sections" /><div><span>CREATE</span><h3>Start with identity, then build the story</h3><p>Students choose a country, add a title and description, upload a flag or cover image, then select only the cultural sections that are relevant.</p><ul><li>Traditions and events</li><li>Recipes and local food</li><li>Music, dance, fashion and language</li><li>Fun facts and custom sections</li></ul></div></div><div className="contributorLayout reverse"><img src="/portfolio/cultural/manage-stall.png" alt="Manage cultural stall screen with editable content modules" /><div><span>MANAGE</span><h3>The same mental model continues after publishing</h3><p>The management view mirrors the creation structure. Contributors can return to individual modules, update details or remove the stall without relearning the interface.</p></div></div></section>
 
-          <section className="culturalSystem" data-reveal><div className="caseSectionTitle"><p>08 / DESIGN SYSTEM</p><h2>A calm teal system supports colourful cultural content.</h2></div><img src="/portfolio/cultural/colour-system.png" alt="Virtual International Student Day colour palette with teal and neutral colour tokens" /><div className="culturalSystemNotes"><div><h3>Casal + Sea</h3><p>Dark and mid teals establish navigation, trust and clear interactive states.</p></div><div><h3>Fountain Blue</h3><p>A brighter accent brings warmth and visibility to selected actions.</p></div><div><h3>Light surfaces</h3><p>Edge Water, Aqua Squeeze and Seashell keep dense content readable and spacious.</p></div></div></section>
+          <section className="culturalSystem" data-reveal><div className="caseSectionTitle"><p>09 / DESIGN SYSTEM</p><h2>A calm teal system supports colourful cultural content.</h2></div><img src="/portfolio/cultural/colour-system.png" alt="Virtual International Student Day colour palette with teal and neutral colour tokens" /><div className="culturalSystemNotes"><div><h3>Casal + Sea</h3><p>Dark and mid teals establish navigation, trust and clear interactive states.</p></div><div><h3>Fountain Blue</h3><p>A brighter accent brings warmth and visibility to selected actions.</p></div><div><h3>Light surfaces</h3><p>Edge Water, Aqua Squeeze and Seashell keep dense content readable and spacious.</p></div></div></section>
 
           <section id="case-build" className="culturalTech" data-reveal><div className="caseSectionTitle"><p>09 / TECHNICAL IMPLEMENTATION</p><h2>Design decisions carried through into a working full-stack product.</h2></div><div className="architecture"><div><span>INTERFACE</span><h3>Next.js / React</h3><p>Responsive screens, reusable modules, navigation and interactive states.</p></div><i>&rarr;</i><div><span>APPLICATION</span><h3>API routes</h3><p>Authentication, content actions and translation requests.</p></div><i>&rarr;</i><div><span>DATA</span><h3>Supabase</h3><p>Profiles, stalls, sections, comments, likes, ratings and visits.</p></div><i>+</i><div><span>SERVICE</span><h3>Translation API</h3><p>Cross-language access to student-created cultural content.</p></div></div></section>
 
@@ -385,9 +385,9 @@ function App() {
         </article>}
         {pathname === "/projects/chat" && <article className="chatCase">
           <a className="caseBack" href="/work" onClick={(event) => navigate(event, "/work")}>&larr; ALL UX PROJECTS</a>
-          <section id="chat-overview" className="chatCaseHero" data-reveal><div><p className="caseKicker">DESKTOP UX/UI  /  COMMUNICATION PLATFORM</p><h1>Make-It-All Chat</h1><h2>A multi-column workspace for keeping team conversations, people and shared files in context.</h2><p>This interface concept explores how employees can move between group discussions and direct messages without losing sight of the conversation or the people involved.</p><div className="caseMeta"><span><b>ROLE</b>UX/UI Design</span><span><b>TOOLS</b>Figma, Components, Prototyping</span><span><b>FOCUS</b>Desktop messaging workflows</span></div></div><img src="/portfolio/group-chat-platform.png" alt="Purple Make-It-All group chat interface presented inside a desktop browser" /></section>
+          <section id="chat-overview" className="chatCaseHero" data-reveal><div><p className="caseKicker">YEAR 2 TEAM PROJECT  /  PRODUCTIVITY &amp; KNOWLEDGE MANAGEMENT</p><h1>Make-It-All Chat</h1><h2>The communication subsystem for a team-built workplace productivity platform.</h2><p>Created as part of a collaborative university project, this desktop chat experience helps employees move between group discussions and direct messages while keeping people, files and conversation context visible.</p><div className="caseMeta"><span><b>MY FOCUS</b>Chat UX/UI, components and prototyping</span><span><b>TEAM CONTEXT</b>Collaborative design and web implementation</span><span><b>COURSEWORK</b>COB290 Team Projects, Part 2</span></div></div><img src="/portfolio/group-chat-platform.png" alt="Purple Make-It-All group chat interface presented inside a desktop browser" /></section>
 
-          <section className="caseSnapshot" aria-label="Make-It-All Chat project snapshot" data-reveal><div><span>THE CHALLENGE</span><p>Organise dense workplace communication without overwhelming the user.</p></div><div><span>MY ROLE</span><p>UX/UI design, component thinking and interactive prototyping.</p></div><div><span>DELIVERABLE</span><p>A multi-column desktop messaging system covering groups and direct messages.</p></div><div className="snapshotOutcome"><span>KEY OUTCOME</span><p>A predictable interface that keeps conversations, people and files in context.</p></div></section><nav className="caseJumpNav" aria-label="Make-It-All Chat case study sections"><span>CASE STUDY</span><div><a href="#chat-overview">Overview</a><a href="#chat-iterations">Iterations</a><a href="#chat-structure">Structure</a><a href="#chat-workflows">Workflows</a><a href="#chat-prototype">Prototype</a><a href="#chat-system">System</a><a href="#chat-outcome">Outcome</a></div></nav><section className="chatChallenge" data-reveal><p>THE DESIGN CHALLENGE</p><h2>Make a complex communication interface feel understandable at a glance.</h2><div><p>Messaging platforms contain several competing layers: navigation, conversation history, active messages, participants, shared media and actions. If every area demands equal attention, the interface quickly becomes overwhelming.</p><p>The design uses a predictable four-column structure and strong colour grouping to help users understand where they are, who they are speaking with and what actions are available.</p></div></section>
+          <section className="caseSnapshot" aria-label="Make-It-All Chat project snapshot" data-reveal><div><span>THE BRIEF</span><p>Extend a team prototype into a working productivity and knowledge-management web system.</p></div><div><span>MY CONTRIBUTION</span><p>Chat UX/UI, reusable components, interaction states and the Figma prototype.</p></div><div><span>TEAM DELIVERY</span><p>A dynamic website, GitHub source code, technical report and live demonstration.</p></div><div className="snapshotOutcome"><span>CHAT OUTCOME</span><p>A consistent group and direct-messaging subsystem designed for implementation.</p></div></section><nav className="caseJumpNav" aria-label="Make-It-All Chat case study sections"><span>CASE STUDY</span><div><a href="#chat-overview">Overview</a><a href="#chat-brief">Brief</a><a href="#chat-iterations">Iterations</a><a href="#chat-structure">Structure</a><a href="#chat-workflows">Workflows</a><a href="#chat-prototype">Prototype</a><a href="#chat-build">Team build</a><a href="#chat-system">System</a><a href="#chat-outcome">Outcome</a></div></nav><section id="chat-brief" className="chatChallenge" data-reveal><p>00 / TEAM PROJECT BRIEF</p><h2>Turn the prototype into a working system for a client company.</h2><div><p>The coursework centred on a team-built productivity and knowledge-management platform. Part 2 required us to implement the prototype presented to users in Part 1, including agreed changes raised during the earlier demonstration.</p><p>The wider team developed the dynamic website using HTML, CSS and JavaScript with PHP and MySQL, coordinated work through GitHub and GCP, and prepared a live demonstration plus a system-design and implementation report.</p></div></section>
 
           <section id="chat-iterations" className="chatIterations" data-reveal>
             <div className="iterationIntro"><p>01 / DESIGN ITERATIONS</p><div><h2>Testing density, colour and selected states</h2><p>I kept the four-column structure consistent while refining how quickly users could scan conversations and understand the active state.</p></div></div>
@@ -405,12 +405,14 @@ function App() {
 
           <section id="chat-workflows" className="chatFlow" data-reveal><div className="caseSectionTitle"><p>04 / MESSAGING WORKFLOWS</p><h2>From finding a person to creating a group</h2></div><div className="flowCopy"><div><span>START A DIRECT CHAT</span><p>Search for a colleague, select their name and begin a focused one-to-one conversation.</p></div><div><span>CREATE A GROUP</span><p>Name the group, choose participants and confirm creation while keeping the selected members visible.</p></div></div><img className="chatFlowImage" src="/portfolio/chat/create-chat-flow.png" alt="New chat and new group creation screens" /></section>
 
-          <section id="chat-prototype" className="chatPrototype" data-reveal><div className="caseSectionTitle"><p>05 / INTERACTIVE PROTOTYPE</p><h2>Seeing the messaging workflow in motion</h2></div><div className="prototypeFrame"><video controls autoPlay muted loop playsInline preload="metadata" aria-label="Group chat interactive prototype walkthrough"><source src="/portfolio/chat/group-chat-prototype.mp4" type="video/mp4" />Your browser does not support embedded video.</video></div><div className="prototypeCaption"><span>FIGMA PROTOTYPE</span><p>The walkthrough demonstrates how the interface behaves across conversation navigation and messaging states, making the intended interaction clearer than a static screen alone.</p></div></section>
+          <section id="chat-prototype" className="chatPrototype" data-reveal><div className="caseSectionTitle"><p>05 / INTERACTIVE PROTOTYPE</p><h2>Making the intended behaviour clear before implementation</h2></div><div className="prototypeFrame"><video controls autoPlay muted loop playsInline preload="metadata" aria-label="Group chat interactive prototype walkthrough"><source src="/portfolio/chat/group-chat-prototype.mp4" type="video/mp4" />Your browser does not support embedded video.</video></div><div className="prototypeCaption"><span>FIGMA PROTOTYPE</span><p>The walkthrough communicates conversation navigation, selected states and messaging behaviour to the team more clearly than static screens alone, supporting discussion before the web build.</p></div></section>
 
-          <section className="directSection" data-reveal><div className="caseSectionTitle"><p>06 / DIRECT MESSAGES</p><h2>A focused experience for one-to-one communication</h2></div><div className="directLayout"><img src="/portfolio/chat/direct-message.png" alt="Direct message conversation with Alex Miller and contact details panel" /><div><h3>Consistent where it matters</h3><p>The direct-message view preserves the same conversation list, message composer and supporting details pattern used by group chat. This reduces relearning when switching modes.</p><ul><li>Presence indicators communicate availability.</li><li>Unread badges highlight conversations requiring attention.</li><li>Contact information and notification controls remain visible.</li><li>Shared media and files stay attached to the conversation context.</li></ul></div></div></section>
+          <section id="chat-build" className="chatImplementation chatAnatomy" data-reveal><div className="caseSectionTitle"><p>06 / FROM PROTOTYPE TO TEAM BUILD</p><h2>Design decisions prepared for a collaborative implementation</h2></div><div className="anatomyGrid"><div><span>01</span><h3>Shared specification</h3><p>The Figma screens documented layout, states and interaction patterns for the chat subsystem.</p></div><div><span>02</span><h3>Dynamic web stack</h3><p>The coursework implementation used HTML, CSS and JavaScript with PHP and a MySQL database.</p></div><div><span>03</span><h3>Team coordination</h3><p>GitHub supported shared source control and visible contributions across the development team.</p></div><div><span>04</span><h3>Demonstration</h3><p>The completed system was presented as a working product, with design and implementation decisions explained.</p></div></div><p className="iterationTakeaway"><b>My contribution:</b> I focused on the chat experience - its information hierarchy, reusable interface patterns, visual states and prototype - within the wider team product.</p></section>
+
+          <section className="directSection" data-reveal><div className="caseSectionTitle"><p>07 / DIRECT MESSAGES</p><h2>A focused experience for one-to-one communication</h2></div><div className="directLayout"><img src="/portfolio/chat/direct-message.png" alt="Direct message conversation with Alex Miller and contact details panel" /><div><h3>Consistent where it matters</h3><p>The direct-message view preserves the same conversation list, message composer and supporting details pattern used by group chat. This reduces relearning when switching modes.</p><ul><li>Presence indicators communicate availability.</li><li>Unread badges highlight conversations requiring attention.</li><li>Contact information and notification controls remain visible.</li><li>Shared media and files stay attached to the conversation context.</li></ul></div></div></section>
 
           <section className="chatSidebarStudy" data-reveal>
-            <div className="caseSectionTitle"><p>07 / SIDEBAR EXPLORATION</p><h2>Finding the right balance between space and clarity</h2></div>
+            <div className="caseSectionTitle"><p>08 / SIDEBAR EXPLORATION</p><h2>Finding the right balance between space and clarity</h2></div>
             <div className="sidebarStudyLayout">
               <img loading="lazy" src="/portfolio/chat/sidebar-exploration.png" alt="Compact and expanded Make-It-All sidebar explorations in purple and teal" />
               <div className="sidebarDecisions">
@@ -422,11 +424,11 @@ function App() {
             <div className="sidebarRationale"><span>WHY IT MATTERS</span><p>The selected approach balances workspace efficiency with discoverability across both visual themes.</p></div>
           </section>
 
-          <section id="chat-system" className="chatSystem" data-reveal><div className="caseSectionTitle"><p>08 / DESIGN SYSTEM</p><h2>Colour with a functional purpose</h2></div><img src="/portfolio/chat/colour-system.png" alt="Purple and cyan colour systems with named swatches and hexadecimal values" /><div className="systemNotes"><div><h3>Primary colours</h3><p>Define navigation, active controls and sent messages while establishing each theme's identity.</p></div><div><h3>Secondary colours</h3><p>Separate conversation surfaces and provide clear selected, hover and supporting states.</p></div><div><h3>Accent colours</h3><p>Cerise highlights notifications, while neutral greys support readable text and inactive elements.</p></div></div></section>
+          <section id="chat-system" className="chatSystem" data-reveal><div className="caseSectionTitle"><p>09 / DESIGN SYSTEM</p><h2>Colour with a functional purpose</h2></div><img src="/portfolio/chat/colour-system.png" alt="Purple and cyan colour systems with named swatches and hexadecimal values" /><div className="systemNotes"><div><h3>Primary colours</h3><p>Define navigation, active controls and sent messages while establishing each theme's identity.</p></div><div><h3>Secondary colours</h3><p>Separate conversation surfaces and provide clear selected, hover and supporting states.</p></div><div><h3>Accent colours</h3><p>Cerise highlights notifications, while neutral greys support readable text and inactive elements.</p></div></div></section>
 
-          <section className="chatComponents" data-reveal><div className="caseSectionTitle"><p>09 / REUSABLE PATTERNS</p><h2>Components support consistency across every conversation</h2></div><div className="componentGrid"><div><i className="componentAvatar">LM</i><h3>Avatar & presence</h3><p>Identity, initials and status remain recognisable at different sizes.</p></div><div><i className="componentBadge">3</i><h3>Unread state</h3><p>Badges add urgency without changing the conversation structure.</p></div><div><i className="componentBubble">Looks great - nice work!</i><h3>Message bubble</h3><p>Alignment and colour distinguish sent and received messages.</p></div><div><i className="componentInput">Type a message... <b>&#10148;</b></i><h3>Message composer</h3><p>A persistent input keeps the primary action easy to locate.</p></div></div></section>
+          <section className="chatComponents" data-reveal><div className="caseSectionTitle"><p>10 / REUSABLE PATTERNS</p><h2>Components support consistency across every conversation</h2></div><div className="componentGrid"><div><i className="componentAvatar">LM</i><h3>Avatar & presence</h3><p>Identity, initials and status remain recognisable at different sizes.</p></div><div><i className="componentBadge">3</i><h3>Unread state</h3><p>Badges add urgency without changing the conversation structure.</p></div><div><i className="componentBubble">Looks great - nice work!</i><h3>Message bubble</h3><p>Alignment and colour distinguish sent and received messages.</p></div><div><i className="componentInput">Type a message... <b>&#10148;</b></i><h3>Message composer</h3><p>A persistent input keeps the primary action easy to locate.</p></div></div></section>
 
-          <section id="chat-outcome" className="chatReflection" data-reveal><div><p>10 / OUTCOME + REFLECTION</p><h2>What this project demonstrates</h2></div><div><p>The concept strengthened my understanding of hierarchy in information-dense desktop products. Repeating a stable layout across group and direct conversations makes the interface easier to predict, while token-based themes show how visual flexibility can work without sacrificing consistency.</p><h3>Next steps</h3><ul><li>Test conversation switching and group creation with representative users.</li><li>Design empty, loading, offline and error states.</li><li>Review keyboard navigation, focus visibility and colour contrast.</li><li>Refine responsive behaviour for smaller desktop and tablet widths.</li></ul><a href="/work" onClick={(event) => navigate(event, "/work")}>BACK TO ALL UX WORK &rarr;</a></div></section>
+          <section id="chat-outcome" className="chatReflection" data-reveal><div><p>11 / OUTCOME + REFLECTION</p><h2>Designing one subsystem within a larger team product</h2></div><div><p>This project strengthened my ability to design within a shared product rather than in isolation. The chat experience had to fit the wider Make-It-All platform, communicate clearly enough for teammates to implement, and remain consistent across group and direct conversations.</p><p>It also gave me practical experience of a team software workflow: responding to a client-style brief, iterating after a demonstration, coordinating through shared source control and presenting a working web system alongside its design rationale.</p><h3>What I would improve next</h3><ul><li>Run task-based usability tests on conversation switching and group creation.</li><li>Document empty, loading, offline and error states before development.</li><li>Complete a keyboard-navigation and colour-contrast audit.</li><li>Pair design tokens more directly with the implemented CSS component library.</li></ul><a href="/work" onClick={(event) => navigate(event, "/work")}>BACK TO ALL UX WORK &rarr;</a></div></section>
         </article>}
         {pathname === "/projects/market" && <article className="marketCase">
           <a className="caseBack" href="/work" onClick={(event) => navigate(event, "/work")}>&larr; ALL UX PROJECTS</a>
@@ -644,53 +646,3 @@ function App() {
 }
 
 export default App;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
