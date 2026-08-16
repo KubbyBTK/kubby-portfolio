@@ -7,6 +7,75 @@
   font-synthesis: none;
 }
 
+/* Compact product and business framing shared by every case study. */
+.productFrame {
+  width: min(1280px, calc(100% - 48px));
+  margin: 1.4rem auto clamp(2.5rem, 5vw, 4.5rem);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  overflow: hidden;
+  background: #f8f6ef;
+  border: 1px solid #c7c3b9;
+  border-radius: 16px;
+}
+
+.productFrame > div {
+  min-width: 0;
+  padding: clamp(1.25rem, 2.2vw, 2rem);
+}
+
+.productFrame > div:not(:last-child) {
+  border-right: 1px solid #d4d0c7;
+}
+
+.productFrame span {
+  display: block;
+  margin-bottom: 0.7rem;
+  color: #716e68;
+  font: 700 0.62rem/1.2 var(--mono);
+  letter-spacing: 0.14em;
+}
+
+.productFrame p {
+  margin: 0;
+  color: #332f2b;
+  font-size: 0.9rem;
+  line-height: 1.58;
+}
+
+.culturalCase .productFrame { border-top: 3px solid #3a9f8d; }
+.chatCase .productFrame { border-top: 3px solid #963fb0; }
+.marketCase .productFrame { border-top: 3px solid #e6589f; }
+.hciCase .productFrame { border-top: 3px solid #ff7857; }
+
+[data-theme="dark"] .productFrame {
+  background: #252321;
+  border-color: #4b4742;
+}
+
+[data-theme="dark"] .productFrame > div:not(:last-child) {
+  border-color: #4b4742;
+}
+
+[data-theme="dark"] .productFrame span { color: #aaa39a; }
+[data-theme="dark"] .productFrame p { color: #f2eee7; }
+
+@media (max-width: 760px) {
+  .productFrame {
+    width: min(100% - 28px, 1280px);
+    grid-template-columns: 1fr;
+  }
+
+  .productFrame > div {
+    padding: 1.15rem 1.25rem 1.3rem;
+  }
+
+  .productFrame > div:not(:last-child) {
+    border-right: 0;
+    border-bottom: 1px solid #d4d0c7;
+  }
+}
+
 * {
   box-sizing: border-box;
 }

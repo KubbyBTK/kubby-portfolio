@@ -46,6 +46,10 @@ function ProjectArtwork({ id }: { id: string }) {
   return <div className="mockup support"><div className="form"><small>STEP 2 OF 4</small><b>Tell us what happened</b><label>Reason for request</label><span>Select a reason</span><label>Supporting details</label><i /><button>Continue</button></div><div className="confirmation"><b>DONE</b><strong>Request submitted</strong><small>We will keep you updated.</small></div></div>;
 }
 
+function ProductFrame({ goal, constraint, tradeoff, label }: { goal: string; constraint: string; tradeoff: string; label: string }) {
+  return <section className="productFrame" aria-label={`${label} product framing`} data-reveal><div><span>GOAL</span><p>{goal}</p></div><div><span>CONSTRAINT</span><p>{constraint}</p></div><div><span>TRADEOFF</span><p>{tradeoff}</p></div></section>;
+}
+
 function App() {
   const [pathname, setPathname] = useState(window.location.pathname);
   const isWork = pathname === "/" || pathname === "/work";
@@ -355,7 +359,7 @@ function App() {
               alt="Virtual International Student Day login and cultural stall discovery screens"
             />
           </section>
-          <section className="caseSnapshot" aria-label="Project snapshot" data-reveal><div><span>THE PROBLEM</span><p>Cultural information can feel fragmented and passive for international students.</p></div><div><span>MY ROLE</span><p>Independent research, UX/UI design and full-stack development.</p></div><div><span>DELIVERABLE</span><p>A responsive, working cultural-exchange platform and dissertation.</p></div><div className="snapshotOutcome"><span>KEY OUTCOME</span><p>Students can create, discover and engage with multimedia cultural stalls.</p></div></section>
+          <ProductFrame label="Virtual International Student Day" goal="Encourage meaningful participation by making it easy for students to contribute, discover and respond to cultural stories." constraint="As a solo final-year project, the research, UX/UI, full-stack build and evaluation all had to be completed within one academic deadline." tradeoff="I concentrated the MVP on accessible country stalls and core community interactions rather than attempting a larger, technically complex virtual world." />
           <nav className="caseJumpNav" aria-label="Final-year project sections"><span>CASE STUDY</span><div><a href="#case-overview">Overview</a><a href="#case-research">Research</a><a href="#case-process">Process</a><a href="#case-product">Final product</a><a href="#case-build">Build</a><a href="#case-testing">Testing</a><a href="#case-outcome">Outcome</a></div></nav>
           <section className="culturalProblem" data-reveal><p>THE OPPORTUNITY</p><h2>Turn cultural discovery from passive browsing into meaningful participation.</h2><div><p>International students often need to navigate a new academic environment while also trying to build belonging. Existing cultural platforms can fragment information, prioritise popular content and leave language barriers unresolved.</p><p>The project reframed International Student Day as an always-accessible digital experience: one where students are not only viewers, but contributors who can represent their own cultures.</p></div></section>
 
@@ -386,8 +390,9 @@ function App() {
         {pathname === "/projects/chat" && <article className="chatCase">
           <a className="caseBack" href="/work" onClick={(event) => navigate(event, "/work")}>&larr; ALL UX PROJECTS</a>
           <section id="chat-overview" className="chatCaseHero" data-reveal><div><p className="caseKicker">YEAR 2 TEAM PROJECT  /  PRODUCTIVITY &amp; KNOWLEDGE MANAGEMENT</p><h1>Make-It-All Chat</h1><h2>The communication subsystem for a team-built workplace productivity platform.</h2><p>Created as part of a collaborative university project, this desktop chat experience helps employees move between group discussions and direct messages while keeping people, files and conversation context visible.</p><div className="caseMeta"><span><b>MY FOCUS</b>Chat UX/UI, components and prototyping</span><span><b>TEAM CONTEXT</b>Collaborative design and web implementation</span><span><b>COURSEWORK</b>COB290 Team Projects, Part 2</span></div></div><img src="/portfolio/group-chat-platform.png" alt="Purple Make-It-All group chat interface presented inside a desktop browser" /></section>
+      <ProductFrame label="Make-It-All Chat" goal="Reduce the effort required to follow workplace conversations by keeping messages, participants, files and actions within one consistent workspace." constraint="The chat subsystem had to integrate with the team's existing architecture and wider productivity platform within a shared coursework deadline." tradeoff="The team prioritised dependable messaging, group management and notifications over expanding the subsystem into voice or video calling." />
 
-          <section className="caseSnapshot" aria-label="Make-It-All Chat project snapshot" data-reveal><div><span>THE BRIEF</span><p>Extend a team prototype into a working productivity and knowledge-management web system.</p></div><div><span>MY CONTRIBUTION</span><p>Chat UX/UI, reusable components, interaction states and the Figma prototype.</p></div><div><span>TEAM DELIVERY</span><p>A dynamic website, GitHub source code, technical report and live demonstration.</p></div><div className="snapshotOutcome"><span>CHAT OUTCOME</span><p>A consistent group and direct-messaging subsystem designed for implementation.</p></div></section><nav className="caseJumpNav" aria-label="Make-It-All Chat case study sections"><span>CASE STUDY</span><div><a href="#chat-overview">Overview</a><a href="#chat-brief">Brief</a><a href="#chat-iterations">Iterations</a><a href="#chat-structure">Structure</a><a href="#chat-workflows">Workflows</a><a href="#chat-prototype">Prototype</a><a href="#chat-build">Team build</a><a href="#chat-system">System</a><a href="#chat-outcome">Outcome</a></div></nav><section id="chat-brief" className="chatChallenge" data-reveal><p>00 / TEAM PROJECT BRIEF</p><h2>Turn the prototype into a working system for a client company.</h2><div><p>The coursework centred on a team-built productivity and knowledge-management platform. Part 2 required us to implement the prototype presented to users in Part 1, including agreed changes raised during the earlier demonstration.</p><p>The wider team developed the dynamic website using HTML, CSS and JavaScript with PHP and MySQL, coordinated work through GitHub and GCP, and prepared a live demonstration plus a system-design and implementation report.</p></div></section>
+          <nav className="caseJumpNav" aria-label="Make-It-All Chat case study sections"><span>CASE STUDY</span><div><a href="#chat-overview">Overview</a><a href="#chat-brief">Brief</a><a href="#chat-iterations">Iterations</a><a href="#chat-structure">Structure</a><a href="#chat-workflows">Workflows</a><a href="#chat-prototype">Prototype</a><a href="#chat-build">Team build</a><a href="#chat-system">System</a><a href="#chat-outcome">Outcome</a></div></nav><section id="chat-brief" className="chatChallenge" data-reveal><p>00 / TEAM PROJECT BRIEF</p><h2>Turn the prototype into a working system for a client company.</h2><div><p>The coursework centred on a team-built productivity and knowledge-management platform. Part 2 required us to implement the prototype presented to users in Part 1, including agreed changes raised during the earlier demonstration.</p><p>The wider team developed the dynamic website using HTML, CSS and JavaScript with PHP and MySQL, coordinated work through GitHub and GCP, and prepared a live demonstration plus a system-design and implementation report.</p></div></section>
 
           <section id="chat-iterations" className="chatIterations" data-reveal>
             <div className="iterationIntro"><p>01 / DESIGN ITERATIONS</p><div><h2>Testing density, colour and selected states</h2><p>I kept the four-column structure consistent while refining how quickly users could scan conversations and understand the active state.</p></div></div>
@@ -433,8 +438,9 @@ function App() {
         {pathname === "/projects/market" && <article className="marketCase">
           <a className="caseBack" href="/work" onClick={(event) => navigate(event, "/work")}>&larr; ALL UX PROJECTS</a>
           <section id="market-overview" className="marketHero" data-reveal><div><p className="caseKicker">MOBILE APPLICATION DEVELOPMENT</p><h1>LboroList</h1><h2>A safer student marketplace for buying, selling and swapping within the Loughborough community.</h2><p>LboroList is a native Android marketplace designed for the Loughborough student community. It supports product discovery, listings, direct messages, item swaps and safer handovers through recommended campus locations.</p><div className="caseMeta"><span><b>ROLE</b>UX/UI Design & Android Development</span><span><b>PLATFORM</b>Android phones and tablets</span><span><b>PROJECT</b>Year 2 mobile development project</span></div></div><img src="/portfolio/student-marketplace-mockup.png" alt="LboroList login, marketplace home and item-detail screens displayed in phone mockups" /></section>
+          <ProductFrame label="LboroList" goal="Help students complete a local second-hand exchange with confidence, from finding an item through to arranging the handover." constraint="The end-to-end concept had to be designed, coded in Kotlin and tested in an Android emulator within a single mobile development module." tradeoff="I prioritised the core discovery, listing, negotiation and campus meet-up journey instead of adding payments, delivery or access beyond the university community." />
 
-          <section className="caseSnapshot" aria-label="LboroList project snapshot" data-reveal><div><span>THE OPPORTUNITY</span><p>Make local second-hand trading safer and more useful for students.</p></div><div><span>MY ROLE</span><p>UX/UI design and native Android development.</p></div><div><span>DELIVERABLE</span><p>A connected Kotlin prototype tested in the Android emulator.</p></div><div className="snapshotOutcome"><span>KEY OUTCOME</span><p>A marketplace journey covering discovery, listings, swaps, messaging and meet-ups.</p></div></section><nav className="caseJumpNav" aria-label="LboroList case study sections"><span>CASE STUDY</span><div><a href="#market-overview">Overview</a><a href="#market-users">Users</a><a href="#market-process">Process</a><a href="#market-journey">Journey</a><a href="#market-product">Screens</a><a href="#market-build">Build</a><a href="#market-outcome">Outcome</a></div></nav><section className="marketProblem" data-reveal><p>THE OPPORTUNITY</p><h2>Make second-hand trading feel local, useful and safe.</h2><div><p>Students regularly need short-term essentials such as textbooks, kitchenware, electronics and furniture. Generic marketplaces can make identity, collection and negotiation feel uncertain.</p><p>LboroList narrows the experience to one university community. Verified email access, campus meet-up locations and direct messaging create a clearer framework for exchanging goods.</p></div></section>
+          <nav className="caseJumpNav" aria-label="LboroList case study sections"><span>CASE STUDY</span><div><a href="#market-overview">Overview</a><a href="#market-users">Users</a><a href="#market-process">Process</a><a href="#market-journey">Journey</a><a href="#market-product">Screens</a><a href="#market-build">Build</a><a href="#market-outcome">Outcome</a></div></nav><section className="marketProblem" data-reveal><p>THE OPPORTUNITY</p><h2>Make second-hand trading feel local, useful and safe.</h2><div><p>Students regularly need short-term essentials such as textbooks, kitchenware, electronics and furniture. Generic marketplaces can make identity, collection and negotiation feel uncertain.</p><p>LboroList narrows the experience to one university community. Verified email access, campus meet-up locations and direct messaging create a clearer framework for exchanging goods.</p></div></section>
 
           <section id="market-users" className="marketAudience" data-reveal><div className="caseSectionTitle"><p>01  /  USERS & VALUE</p><h2>Designed around student life</h2></div><div className="valueGrid"><div><span>BUY</span><h3>Find affordable essentials</h3><p>Browse nearby listings, search by item and filter by category, price or date.</p></div><div><span>SELL</span><h3>Give unused items a second life</h3><p>Create a listing with images and details, then track its status from a personal profile.</p></div><div><span>SWAP</span><h3>Exchange without spending</h3><p>Propose an item swap, negotiate in chat and agree on a convenient campus location.</p></div></div></section>
 
@@ -454,32 +460,7 @@ function App() {
             <div><p className="caseKicker">HCI CASE STUDY  /  MOBILE UX/UI</p><h1>ArtEase</h1><h2>Academic support designed around the emotional realities of Art & Design students.</h2><p>ArtEase brings extension requests, critique sharing and tutor feedback into one supportive mobile experience-reducing the uncertainty and cognitive load created by scattered university systems.</p><div className="caseMeta"><span><b>ROLE</b>UX Research, UX/UI Design, Prototyping</span><span><b>TOOLS</b>Figma, Paper Prototypes, Usability Testing</span><span><b>PROJECT</b>Individual HCI coursework</span></div></div>
             <img src="/portfolio/feedback-extension-mockup.png" alt="Three ArtEase mobile screens showing the dashboard, extension request and critique hub" />
           </section>
-
-          <section
-            className="caseSnapshot"
-            aria-label="ArtEase project snapshot"
-            data-reveal
-          >
-            <div>
-              <span>THE CHALLENGE</span>
-              <p>Reduce uncertainty around stressful academic support tasks.</p>
-            </div>
-
-            <div>
-              <span>MY ROLE</span>
-              <p>UX research, interaction design, prototyping and usability evaluation.</p>
-            </div>
-
-            <div>
-              <span>DELIVERABLE</span>
-              <p>A tested mobile prototype for extensions, critique and tutor feedback.</p>
-            </div>
-
-            <div className="snapshotOutcome">
-              <span>KEY OUTCOME</span>
-              <p>Clearer journeys that support confidence as well as task completion.</p>
-            </div>
-          </section>
+          <ProductFrame label="ArtEase" goal="Help students complete stressful academic support tasks with greater clarity, confidence and control." constraint="One individual HCI project had to cover extension requests, critique sharing and tutor-feedback organisation within a single mobile prototype." tradeoff="I used guided, multi-step journeys instead of shorter forms or deeper automation so students could understand each stage and catch errors before submission." />
 
           <nav
             className="caseJumpNav"
